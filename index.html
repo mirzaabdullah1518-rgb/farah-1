@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Little Secret ❤️</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Animated Background -->
+
+<div id="background">
+
+<div id="stars"></div>
+
+<div id="particles"></div>
+
+</div>
+
+<!-- Loading Screen -->
+
+<div id="loading">
+
+<div class="heart">
+
+❤️
+
+</div>
+
+<h2>
+
+Decrypting Secret...
+
+</h2>
+
+</div>
+
+<!-- Welcome -->
+
+<section id="welcome" class="page hidden">
+
+<div class="glass">
+
+<h1>
+
+A Little Secret Just For You
+
+</h1>
+
+<p>
+
+Here is a little secret for you,
+
+and you are the only one who can solve it.
+
+</p>
+
+<p>
+
+Every puzzle reveals a piece of a story,
+
+and at the end you will know what it really means.
+
+</p>
+
+<p class="anniversary">
+
+Happy One Month Anniversary
+
+Farah ❤️
+
+</p>
+
+<button id="startJourney">
+
+Begin The Journey
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Chapter 1 -->
+
+<section id="chapter1" class="page hidden">
+
+<div class="glass">
+
+<h1>
+
+Chapter I
+
+</h1>
+
+<h2>
+
+Where It All Began
+
+</h2>
+
+<p>
+
+Every beautiful story has a beginning.
+
+Can you remember ours?
+
+</p>
+
+<div class="answers">
+
+<button class="answer">
+
+Instagram
+
+</button>
+
+<button class="answer">
+
+WhatsApp
+
+</button>
+
+<button class="answer correct">
+
+Hinge
+
+</button>
+
+<button class="answer">
+
+Snapchat
+
+</button>
+
+</div>
+
+<p id="chapter1Message"></p>
+
+<div class="photoBox hidden" id="photoBox1">
+
+<img src="images/photo1.jpg">
+
+<p>
+
+Who knew one swipe would change everything ❤️
+
+</p>
+
+<button id="chapter1Next">
+
+Continue
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Chapter 2 -->
+
+<section id="chapter2" class="page hidden">
+
+<div class="glass">
+
+<h1>
+
+Chapter II
+
+</h1>
+
+<h2>
+
+Our First Date
+
+</h2>
+
+<p>
+
+Where was our first date?
+
+</p>
+
+<input
+
+type="text"
+
+id="dateInput"
+
+placeholder="Type your answer..."
+
+>
+
+<button id="checkDate">
+
+Unlock Memory ❤️
+
+</button>
+
+<p id="chapter2Message"></p>
+
+<div class="photoBox hidden" id="photoBox2">
+
+<img src="images/photo2.jpg">
+
+<p>
+
+Hudson Chopsticks ❤️
+
+</p>
+
+<button id="chapter2Next">
+
+Continue
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+<!-- Chapter 3 -->
+
+<section id="chapter3" class="page hidden">
+
+<div class="glass">
+
+<h1>Chapter III</h1>
+
+<h2>Hidden In Plain Sight</h2>
+
+<p>
+
+Sometimes the most precious memories are hidden in plain sight.
+
+Find the hidden ❤️
+
+</p>
+
+<div class="photoPuzzle">
+
+<img src="images/photo3.jpg" id="puzzlePhoto">
+
+<div id="hiddenHeart">❤️</div>
+
+</div>
+
+<p id="chapter3Message"></p>
+
+<button id="chapter3Next" class="hidden">
+
+Continue
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Chapter 4 -->
+
+<section id="chapter4" class="page hidden">
+
+<div class="glass">
+
+<h1>Chapter IV</h1>
+
+<h2>Rain Never Lies 🌧️</h2>
+
+<p>
+
+If I could relive one memory forever...
+
+which one would it be?
+
+</p>
+
+<div class="answers">
+
+<button class="rainAnswer">
+
+Movie Night
+
+</button>
+
+<button class="rainAnswer">
+
+Late Night Calls
+
+</button>
+
+<button class="rainAnswer correctRain">
+
+Scooty in the Rain 🌧️
+
+</button>
+
+<button class="rainAnswer">
+
+Our First Selfie
+
+</button>
+
+</div>
+
+<p id="chapter4Message"></p>
+
+<div class="photoBox hidden" id="photoBox4">
+
+<img src="images/photo4.jpg">
+
+<p>
+
+If I could relive one day forever...
+
+it would be this one. ❤️
+
+</p>
+
+<button id="chapter4Next">
+
+Reveal The Secret
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Final Chapter -->
+
+<section id="finalChapter" class="page hidden">
+
+<div class="glass finalGlass">
+
+<h1>
+
+The Secret ❤️
+
+</h1>
+
+<div id="crystals">
+
+💎 💎 💎 💎
+
+</div>
+
+<h2>
+
+Everything was leading here...
+
+</h2>
+
+<div id="letter"></div>
+
+<img src="images/photo5.jpg" id="finalPhoto" class="hidden">
+
+<button id="finishBtn" class="hidden">
+
+One Last Surprise ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Music -->
+
+<audio id="bgMusic" loop>
+
+<source src="music/music.mp3" type="audio/mpeg">
+
+</audio>
+
+<button id="musicBtn">
+
+🎵
+
+</button>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
